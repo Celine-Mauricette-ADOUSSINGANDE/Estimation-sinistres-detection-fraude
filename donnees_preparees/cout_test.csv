@@ -1,0 +1,201 @@
+months_as_customer,policy_deductable,policy_annual_premium,umbrella_limit,capital-gains,capital-loss,incident_hour_of_the_day,number_of_vehicles_involved,bodily_injuries,witnesses,anciennete_contrat_jours,age_vehicule,csl_par_personne,csl_par_accident,policy_state,incident_type,collision_type,incident_severity,authorities_contacted,incident_state,incident_city,property_damage,police_report_available,auto_make,jour_semaine,periode_journee,cible
+285,2000,1144.3,0.0,52600,0,3,1,1,0,8568,5,250,500,OH,Vehicle Theft,,Minor Damage,Police,WV,Northbrook,YES,,Honda,Wednesday,nuit,5500
+230,1000,1060.74,0.0,0,-51500,15,1,2,3,3560,19,500,1000,IL,Single Vehicle Collision,Rear Collision,Major Damage,Ambulance,SC,Columbus,YES,,Suburu,Friday,apres_midi,49100
+101,1000,1053.04,7000000.0,52000,-44500,20,3,1,3,976,2,100,300,OH,Multi-vehicle Collision,Rear Collision,Minor Damage,Ambulance,NC,Northbrook,NO,,Saab,Tuesday,soir,54240
+266,500,1093.83,4000000.0,0,-49600,18,3,1,1,4370,0,100,300,IN,Multi-vehicle Collision,Side Collision,Major Damage,Ambulance,WV,Springfield,,NO,Suburu,Saturday,soir,53280
+430,2000,1326.62,7000000.0,0,0,19,3,0,3,4011,17,250,500,OH,Multi-vehicle Collision,Front Collision,Minor Damage,Fire,NY,Riverwood,,YES,Nissan,Saturday,soir,81800
+130,500,1383.49,3000000.0,35100,0,4,3,2,3,4358,19,250,500,OH,Multi-vehicle Collision,Side Collision,Minor Damage,Police,NC,Arlington,,YES,Suburu,Friday,nuit,67500
+234,500,1780.67,0.0,0,0,3,1,1,0,4641,3,500,1000,IN,Single Vehicle Collision,Side Collision,Major Damage,Ambulance,NC,Springfield,NO,NO,Ford,Thursday,nuit,70200
+14,2000,1587.96,0.0,0,-26900,18,1,2,1,4590,3,250,500,OH,Single Vehicle Collision,Rear Collision,Major Damage,Fire,WV,Riverwood,,YES,Audi,Saturday,soir,71280
+335,1000,1538.26,6000000.0,62200,-31400,12,3,2,3,2908,6,100,300,OH,Multi-vehicle Collision,Side Collision,Minor Damage,Ambulance,NY,Riverwood,YES,YES,Volkswagen,Saturday,apres_midi,34320
+359,2000,1367.68,0.0,0,0,13,1,0,3,7753,3,100,300,OH,Single Vehicle Collision,Front Collision,Total Loss,Police,SC,Arlington,NO,NO,Mercedes,Sunday,apres_midi,55500
+78,1000,1377.23,0.0,72600,0,1,3,2,1,8734,18,250,500,OH,Multi-vehicle Collision,Side Collision,Minor Damage,Other,NY,Hillsdale,,,Nissan,Sunday,nuit,52290
+89,2000,1482.53,0.0,49100,-45100,5,1,1,2,6,13,100,300,IN,Parked Car,,Trivial Damage,Police,WV,Northbrook,YES,,Audi,Friday,nuit,100
+11,2000,1217.69,0.0,24000,0,6,3,1,0,5040,11,500,1000,OH,Multi-vehicle Collision,Side Collision,Major Damage,Other,SC,Springfield,,,Dodge,Monday,matin,53460
+463,1000,979.73,0.0,51700,0,14,2,1,2,7498,16,250,500,IL,Multi-vehicle Collision,Front Collision,Major Damage,Other,SC,Columbus,,NO,Chevrolet,Thursday,apres_midi,72400
+187,500,1232.57,0.0,59500,0,7,3,0,0,4349,4,500,1000,IN,Multi-vehicle Collision,Side Collision,Minor Damage,Fire,NY,Arlington,,,Nissan,Sunday,matin,45100
+436,500,1362.31,0.0,67600,-65300,16,1,0,2,8309,10,250,500,IN,Single Vehicle Collision,Front Collision,Minor Damage,Ambulance,VA,Arlington,NO,NO,Saab,Tuesday,apres_midi,82060
+330,1000,1625.65,0.0,0,0,10,1,1,3,6091,9,250,500,OH,Single Vehicle Collision,Side Collision,Major Damage,Ambulance,VA,Springfield,YES,,Dodge,Thursday,matin,59500
+194,1000,1193.45,0.0,0,0,11,1,2,1,3897,18,250,500,IL,Single Vehicle Collision,Rear Collision,Total Loss,Ambulance,WV,Northbend,,YES,Nissan,Saturday,matin,58800
+251,2000,1231.98,0.0,0,-31700,10,1,0,0,5753,18,500,1000,IN,Single Vehicle Collision,Rear Collision,Minor Damage,Police,NY,Hillsdale,YES,,Dodge,Thursday,matin,44240
+64,1000,954.16,0.0,53200,0,22,4,0,0,5448,10,250,500,IL,Multi-vehicle Collision,Side Collision,Major Damage,Ambulance,SC,Columbus,NO,,Toyota,Sunday,soir,75600
+230,2000,1101.83,0.0,28900,0,0,3,0,3,2883,4,500,1000,IN,Multi-vehicle Collision,Front Collision,Minor Damage,Police,NY,Arlington,,YES,BMW,Thursday,nuit,51900
+144,2000,1896.91,0.0,73700,0,17,3,1,3,835,0,250,500,OH,Multi-vehicle Collision,Rear Collision,Major Damage,Fire,SC,Columbus,YES,NO,Chevrolet,Saturday,apres_midi,54400
+259,2000,1170.53,0.0,65000,-49200,17,3,1,2,6929,9,100,300,OH,Multi-vehicle Collision,Rear Collision,Total Loss,Fire,WV,Northbend,NO,YES,Nissan,Monday,apres_midi,62590
+76,500,1493.5,5000000.0,39900,-44000,7,1,2,1,2880,20,500,1000,OH,Vehicle Theft,,Minor Damage,Police,WV,Northbrook,NO,NO,Mercedes,Saturday,matin,8030
+304,1000,1525.86,0.0,0,0,2,1,1,1,4866,2,100,300,IN,Single Vehicle Collision,Side Collision,Minor Damage,Other,NC,Northbend,YES,YES,Saab,Wednesday,nuit,73370
+188,1000,1340.24,0.0,0,-68800,8,3,1,0,7618,20,250,500,IL,Multi-vehicle Collision,Rear Collision,Minor Damage,Police,NY,Hillsdale,YES,,Dodge,Sunday,matin,76010
+141,1000,1851.78,0.0,78800,0,13,1,1,0,5322,13,250,500,IL,Single Vehicle Collision,Front Collision,Total Loss,Fire,SC,Riverwood,NO,YES,Audi,Monday,apres_midi,61740
+266,2000,1578.54,0.0,0,-41400,18,1,1,3,2169,19,100,300,OH,Single Vehicle Collision,Front Collision,Minor Damage,Fire,WV,Hillsdale,NO,YES,Nissan,Wednesday,soir,83490
+211,500,1040.75,0.0,0,0,1,1,1,1,6741,4,100,300,IL,Single Vehicle Collision,Rear Collision,Total Loss,Ambulance,WV,Northbend,YES,,BMW,Tuesday,nuit,42000
+219,1000,1114.29,0.0,51300,0,1,1,2,2,4585,9,100,300,IN,Single Vehicle Collision,Side Collision,Major Damage,Ambulance,VA,Northbrook,,YES,Toyota,Thursday,nuit,66660
+27,500,1442.99,0.0,0,0,21,1,1,1,6568,3,100,300,IL,Single Vehicle Collision,Front Collision,Total Loss,Police,WV,Arlington,NO,YES,Toyota,Friday,soir,27700
+88,1000,1194.0,0.0,0,0,6,1,1,2,2668,2,250,500,IN,Single Vehicle Collision,Rear Collision,Major Damage,Ambulance,SC,Northbrook,YES,YES,Ford,Friday,matin,66780
+347,500,1480.79,9000000.0,0,-12100,15,1,0,2,6655,18,500,1000,OH,Single Vehicle Collision,Side Collision,Total Loss,Other,NC,Hillsdale,YES,,Jeep,Wednesday,apres_midi,103560
+36,1000,1115.81,0.0,0,-59800,20,3,1,3,463,7,500,1000,IL,Multi-vehicle Collision,Side Collision,Minor Damage,Ambulance,NY,Columbus,YES,,Dodge,Thursday,soir,48780
+303,1000,709.14,0.0,0,0,3,3,1,0,3681,9,100,300,IN,Multi-vehicle Collision,Rear Collision,Minor Damage,Fire,NY,Northbrook,NO,NO,Toyota,Thursday,nuit,54890
+47,500,1161.31,0.0,64800,-24300,23,1,1,3,4025,3,500,1000,IL,Single Vehicle Collision,Front Collision,Minor Damage,Police,SC,Springfield,YES,,Chevrolet,Wednesday,soir,62920
+243,1000,1129.23,0.0,17300,-60400,1,1,1,0,6517,16,100,300,IN,Single Vehicle Collision,Front Collision,Major Damage,Fire,WV,Hillsdale,,YES,Suburu,Monday,nuit,50300
+16,1000,968.46,0.0,50800,-66200,0,3,0,2,4566,20,100,300,IL,Multi-vehicle Collision,Side Collision,Total Loss,Ambulance,WV,Columbus,,,Dodge,Tuesday,nuit,59400
+325,500,1348.83,0.0,46300,-77500,21,3,1,2,572,16,500,1000,IL,Multi-vehicle Collision,Rear Collision,Minor Damage,Fire,NC,Springfield,,YES,Toyota,Sunday,soir,76120
+258,1000,1110.37,10000000.0,34400,-56800,14,3,0,1,5800,18,100,300,IN,Multi-vehicle Collision,Side Collision,Total Loss,Other,NY,Riverwood,NO,,Accura,Saturday,apres_midi,47700
+97,1000,1252.08,0.0,0,0,4,2,2,2,8497,15,250,500,IL,Multi-vehicle Collision,Rear Collision,Major Damage,Other,VA,Springfield,YES,NO,Honda,Sunday,nuit,50400
+467,2000,977.4,0.0,82200,0,2,1,2,3,4368,1,500,1000,IN,Single Vehicle Collision,Front Collision,Total Loss,Fire,NY,Columbus,YES,NO,Nissan,Saturday,nuit,55700
+156,2000,1134.08,0.0,0,0,3,1,2,0,6713,2,100,300,IL,Single Vehicle Collision,Front Collision,Major Damage,Police,NC,Arlington,,,Ford,Saturday,nuit,59000
+228,1000,1583.91,6000000.0,66000,-46000,20,1,0,1,256,6,500,1000,IL,Vehicle Theft,,Minor Damage,,NY,Arlington,NO,NO,Accura,Tuesday,soir,6500
+160,1000,1422.78,0.0,61600,0,17,3,2,3,2172,9,500,1000,IL,Multi-vehicle Collision,Front Collision,Total Loss,Ambulance,NC,Riverwood,,YES,Nissan,Tuesday,apres_midi,52800
+33,500,1402.78,5000000.0,70300,-50300,2,1,0,1,2523,3,100,300,OH,Single Vehicle Collision,Rear Collision,Minor Damage,Ambulance,NY,Northbrook,YES,,Toyota,Monday,nuit,56070
+287,1000,1230.69,0.0,0,-54600,19,1,0,2,2746,9,500,1000,OH,Single Vehicle Collision,Front Collision,Minor Damage,Fire,VA,Springfield,NO,NO,Accura,Saturday,soir,53800
+84,2000,1035.79,0.0,44400,-51500,9,1,1,0,4246,5,500,1000,IL,Single Vehicle Collision,Side Collision,Minor Damage,Police,SC,Northbend,NO,YES,Volkswagen,Friday,matin,57640
+446,2000,1373.21,0.0,42700,-64900,10,3,0,0,8102,3,100,300,IN,Multi-vehicle Collision,Front Collision,Total Loss,Police,SC,Northbrook,NO,NO,Jeep,Saturday,matin,62800
+259,1000,1422.36,0.0,0,-83900,12,3,1,3,7067,3,250,500,OH,Multi-vehicle Collision,Side Collision,Minor Damage,Fire,PA,Columbus,NO,,Nissan,Saturday,apres_midi,46560
+107,2000,1018.73,5000000.0,20000,-82700,21,3,1,2,7368,14,100,300,IL,Multi-vehicle Collision,Side Collision,Total Loss,Police,NY,Riverwood,YES,,Honda,Tuesday,soir,93730
+185,2000,1421.59,0.0,0,0,8,1,2,3,5446,4,500,1000,IN,Vehicle Theft,,Trivial Damage,Police,WV,Arlington,,YES,Ford,Saturday,matin,4950
+473,2000,1131.4,0.0,55700,0,12,4,0,0,8137,16,100,300,IN,Multi-vehicle Collision,Side Collision,Major Damage,Other,WV,Hillsdale,YES,NO,Accura,Thursday,apres_midi,63120
+73,1000,1447.78,0.0,35100,-59900,15,3,1,0,8016,14,250,500,IL,Multi-vehicle Collision,Rear Collision,Total Loss,Other,SC,Arlington,YES,,Dodge,Saturday,apres_midi,44910
+176,500,1365.46,4000000.0,0,-56600,14,3,2,1,1538,7,250,500,OH,Multi-vehicle Collision,Side Collision,Minor Damage,Fire,SC,Columbus,NO,NO,Chevrolet,Thursday,apres_midi,44280
+175,500,915.29,0.0,82400,-57100,14,1,2,1,7210,6,100,300,OH,Single Vehicle Collision,Front Collision,Major Damage,Other,NY,Arlington,,YES,Honda,Monday,apres_midi,36720
+92,500,1592.41,0.0,58900,-29100,22,1,2,3,6217,19,500,1000,IL,Single Vehicle Collision,Rear Collision,Total Loss,Ambulance,WV,Columbus,,YES,Jeep,Friday,soir,53400
+282,500,1452.27,0.0,75800,0,19,1,1,2,3095,8,250,500,OH,Single Vehicle Collision,Side Collision,Major Damage,Ambulance,SC,Northbend,NO,NO,Audi,Thursday,soir,46800
+144,500,1427.46,0.0,0,0,3,3,0,0,7823,20,100,300,IL,Multi-vehicle Collision,Side Collision,Major Damage,Police,WV,Springfield,,,Dodge,Friday,nuit,87900
+232,500,944.03,0.0,0,-58400,11,1,2,3,660,0,100,300,IN,Single Vehicle Collision,Rear Collision,Minor Damage,Other,WV,Riverwood,YES,,Toyota,Thursday,matin,77000
+168,1000,1059.52,0.0,0,-40600,13,2,1,1,5414,8,100,300,IN,Multi-vehicle Collision,Side Collision,Major Damage,Other,VA,Hillsdale,,,Saab,Sunday,apres_midi,57720
+131,2000,1081.17,0.0,0,-65200,3,1,0,1,8877,5,100,300,IL,Parked Car,,Minor Damage,Police,NY,Northbend,,NO,Toyota,Wednesday,nuit,4900
+212,1000,1524.45,0.0,73200,0,17,3,0,2,4402,9,500,1000,IL,Multi-vehicle Collision,Side Collision,Minor Damage,Other,NY,Northbrook,YES,YES,Nissan,Wednesday,apres_midi,82400
+124,1000,1235.14,0.0,0,-32100,20,3,0,1,4819,3,250,500,OH,Multi-vehicle Collision,Side Collision,Total Loss,Other,OH,Hillsdale,,,Volkswagen,Tuesday,soir,60200
+137,500,1039.55,0.0,55600,-59700,4,3,2,1,1158,10,250,500,IL,Multi-vehicle Collision,Front Collision,Minor Damage,Other,WV,Columbus,,,Chevrolet,Monday,nuit,74030
+464,1000,1125.37,0.0,0,-56400,6,3,0,2,8864,15,500,1000,OH,Multi-vehicle Collision,Rear Collision,Major Damage,Police,VA,Northbend,,YES,Saab,Tuesday,matin,79800
+156,500,1367.99,0.0,26500,0,23,3,0,3,1980,17,100,300,IL,Multi-vehicle Collision,Front Collision,Major Damage,Fire,WV,Northbend,,,Saab,Tuesday,soir,55200
+156,500,1090.65,0.0,0,-51800,16,4,1,2,8011,5,250,500,IN,Multi-vehicle Collision,Rear Collision,Minor Damage,Police,NC,Columbus,,YES,Honda,Friday,apres_midi,53400
+97,1000,830.31,0.0,0,-32600,22,1,1,0,1797,9,100,300,OH,Single Vehicle Collision,Rear Collision,Total Loss,Ambulance,SC,Springfield,,,Jeep,Tuesday,soir,45270
+182,1000,1022.42,0.0,50000,-56900,13,1,0,2,1163,7,100,300,IN,Single Vehicle Collision,Front Collision,Total Loss,Other,SC,Northbend,YES,,Audi,Tuesday,apres_midi,71100
+78,1000,1234.2,6000000.0,0,0,3,1,2,2,1444,13,250,500,IL,Vehicle Theft,,Minor Damage,Police,NY,Northbrook,YES,NO,Nissan,Thursday,nuit,7500
+85,1000,796.35,0.0,72400,-77000,9,3,2,1,4821,11,100,300,OH,Multi-vehicle Collision,Rear Collision,Total Loss,Fire,SC,Northbend,YES,YES,Ford,Friday,matin,58960
+479,2000,1304.83,0.0,0,0,18,1,0,0,6395,14,100,300,IL,Single Vehicle Collision,Rear Collision,Total Loss,Ambulance,NY,Arlington,NO,NO,Honda,Friday,soir,60600
+240,500,1533.71,9000000.0,0,-70900,18,2,0,2,3773,7,100,300,IN,Multi-vehicle Collision,Rear Collision,Total Loss,Fire,VA,Northbend,YES,,Ford,Saturday,soir,66550
+229,1000,1331.94,0.0,0,-55400,17,1,0,2,7289,11,500,1000,IN,Single Vehicle Collision,Rear Collision,Total Loss,Other,NY,Columbus,NO,YES,Saab,Thursday,apres_midi,54560
+245,1000,1361.45,0.0,39300,0,12,1,0,2,1892,16,500,1000,IL,Single Vehicle Collision,Rear Collision,Minor Damage,Ambulance,OH,Northbend,YES,YES,Suburu,Sunday,apres_midi,82170
+5,2000,1137.02,0.0,31500,0,22,1,1,3,182,12,250,500,IL,Single Vehicle Collision,Rear Collision,Total Loss,Ambulance,WV,Springfield,YES,,Audi,Sunday,soir,88110
+274,2000,1352.31,0.0,40700,-47300,22,1,0,3,5017,9,100,300,OH,Single Vehicle Collision,Front Collision,Major Damage,Fire,NY,Northbend,YES,YES,BMW,Friday,soir,63840
+422,1000,1555.52,0.0,43600,-67800,11,1,1,1,1553,16,100,300,IN,Single Vehicle Collision,Front Collision,Major Damage,Ambulance,NC,Northbrook,YES,NO,Mercedes,Saturday,matin,85250
+295,500,1672.88,0.0,0,0,5,1,1,1,5883,18,100,300,IN,Single Vehicle Collision,Rear Collision,Minor Damage,Fire,NY,Columbus,YES,NO,Honda,Tuesday,nuit,60700
+155,1000,919.37,0.0,83600,0,0,1,0,3,7832,18,250,500,OH,Single Vehicle Collision,Front Collision,Minor Damage,Ambulance,NY,Northbrook,,,Nissan,Sunday,nuit,48360
+153,500,991.39,0.0,45600,-61400,0,3,1,0,7670,15,250,500,IL,Multi-vehicle Collision,Side Collision,Total Loss,Other,WV,Springfield,,NO,Nissan,Friday,nuit,77770
+72,500,973.8,0.0,0,-85900,9,1,1,0,7468,2,500,1000,OH,Single Vehicle Collision,Rear Collision,Major Damage,Ambulance,WV,Arlington,,NO,Dodge,Friday,matin,66200
+134,1000,1000.06,0.0,0,0,17,1,1,0,4962,1,100,300,OH,Single Vehicle Collision,Side Collision,Total Loss,Other,NY,Columbus,,,Audi,Friday,apres_midi,82720
+366,1000,1561.41,0.0,21200,0,5,3,1,3,8946,3,500,1000,IN,Multi-vehicle Collision,Rear Collision,Minor Damage,Police,NY,Arlington,YES,NO,Mercedes,Sunday,nuit,70290
+120,1000,1425.54,0.0,78300,0,22,3,2,0,5095,5,100,300,OH,Multi-vehicle Collision,Front Collision,Total Loss,Ambulance,SC,Riverwood,NO,NO,Ford,Thursday,soir,51210
+281,1000,1515.18,6000000.0,0,0,21,3,1,0,7877,16,100,300,OH,Multi-vehicle Collision,Side Collision,Minor Damage,Fire,SC,Northbrook,NO,NO,BMW,Friday,soir,60190
+164,500,1114.68,0.0,44500,-55900,5,1,1,0,1456,13,500,1000,IN,Vehicle Theft,,Trivial Damage,Police,SC,Springfield,YES,NO,Mercedes,Monday,nuit,4320
+237,500,911.53,0.0,53200,0,23,1,0,1,2130,17,250,500,OH,Single Vehicle Collision,Rear Collision,Major Damage,Police,WV,Northbrook,NO,NO,Chevrolet,Wednesday,soir,59200
+103,1000,969.88,6000000.0,0,0,21,1,1,0,8034,13,100,300,IN,Single Vehicle Collision,Rear Collision,Minor Damage,Ambulance,NY,Columbus,NO,YES,Chevrolet,Wednesday,soir,76920
+322,1000,1156.19,0.0,49900,-62700,20,3,0,3,3710,5,100,300,IL,Multi-vehicle Collision,Side Collision,Major Damage,Fire,NY,Northbrook,YES,,Jeep,Sunday,soir,49400
+371,1000,1569.33,0.0,79600,0,2,3,2,1,7658,4,250,500,IN,Multi-vehicle Collision,Side Collision,Major Damage,Other,WV,Springfield,NO,YES,Volkswagen,Thursday,nuit,84500
+230,2000,1221.14,0.0,48100,0,13,1,0,2,4574,13,100,300,IN,Single Vehicle Collision,Side Collision,Total Loss,Ambulance,VA,Hillsdale,,,Audi,Wednesday,apres_midi,75460
+119,2000,1079.92,0.0,88800,0,1,1,0,1,826,8,250,500,OH,Single Vehicle Collision,Rear Collision,Total Loss,Ambulance,PA,Riverwood,,YES,Volkswagen,Thursday,nuit,53600
+338,2000,1486.04,0.0,0,-56200,1,3,2,3,2546,1,250,500,OH,Multi-vehicle Collision,Rear Collision,Major Damage,Other,OH,Northbrook,NO,,Dodge,Wednesday,nuit,64100
+405,500,1237.88,0.0,0,-46900,11,1,0,0,994,18,250,500,IL,Single Vehicle Collision,Front Collision,Major Damage,Police,NY,Arlington,,,Mercedes,Tuesday,matin,63580
+122,1000,1629.94,0.0,0,-47100,17,1,0,1,8474,1,250,500,OH,Parked Car,,Trivial Damage,,SC,Riverwood,,NO,Dodge,Monday,apres_midi,3850
+312,1000,1212.07,0.0,66900,-51800,17,3,2,3,4649,15,500,1000,OH,Multi-vehicle Collision,Side Collision,Total Loss,Fire,NY,Northbend,NO,NO,Mercedes,Sunday,apres_midi,56320
+65,1000,1099.95,0.0,0,-71900,14,1,1,0,5513,10,250,500,OH,Single Vehicle Collision,Side Collision,Major Damage,Other,NY,Arlington,NO,YES,Accura,Thursday,apres_midi,52400
+283,500,1195.01,0.0,60700,-54300,13,3,0,2,805,4,100,300,OH,Multi-vehicle Collision,Side Collision,Major Damage,Other,WV,Northbend,NO,,Mercedes,Thursday,apres_midi,42700
+30,500,1488.26,0.0,0,-63500,17,3,2,2,5038,7,500,1000,IN,Multi-vehicle Collision,Side Collision,Total Loss,Police,WV,Northbrook,NO,,Saab,Saturday,apres_midi,57900
+32,2000,1260.32,6000000.0,0,-79800,16,1,1,2,106,6,100,300,OH,Single Vehicle Collision,Side Collision,Total Loss,Fire,VA,Northbrook,,,Toyota,Saturday,apres_midi,45500
+266,1000,763.67,0.0,12800,-49700,12,1,1,3,6047,10,500,1000,IL,Single Vehicle Collision,Side Collision,Total Loss,Police,SC,Northbrook,YES,YES,Jeep,Wednesday,apres_midi,70830
+15,1000,1829.63,0.0,56700,0,21,3,1,0,6305,6,100,300,IL,Multi-vehicle Collision,Side Collision,Total Loss,Other,SC,Arlington,YES,,Audi,Tuesday,soir,67650
+12,1000,1143.95,0.0,51400,0,13,3,2,1,7383,4,500,1000,IL,Multi-vehicle Collision,Rear Collision,Minor Damage,Police,NY,Riverwood,NO,,Nissan,Wednesday,apres_midi,53370
+108,2000,694.45,0.0,0,0,6,3,0,1,9124,4,100,300,IL,Multi-vehicle Collision,Side Collision,Major Damage,Police,WV,Northbend,,YES,Nissan,Tuesday,matin,64350
+147,500,1054.92,6000000.0,51900,0,4,1,0,0,6549,2,250,500,IN,Single Vehicle Collision,Front Collision,Major Damage,Other,NY,Northbrook,,,Toyota,Friday,nuit,68240
+148,500,1471.24,0.0,57500,-93600,4,3,2,2,4660,18,100,300,OH,Multi-vehicle Collision,Side Collision,Minor Damage,Police,NC,Riverwood,NO,NO,Dodge,Thursday,nuit,32480
+377,500,1693.63,0.0,0,-64000,10,3,1,3,6742,0,100,300,IL,Multi-vehicle Collision,Front Collision,Total Loss,Fire,WV,Hillsdale,YES,NO,Saab,Tuesday,matin,59040
+250,1000,1243.84,0.0,47900,-73400,22,1,1,3,572,4,500,1000,OH,Single Vehicle Collision,Side Collision,Minor Damage,Other,VA,Columbus,YES,NO,Volkswagen,Friday,soir,64900
+173,1000,1274.63,0.0,51000,0,22,1,2,3,2731,20,250,500,OH,Single Vehicle Collision,Rear Collision,Total Loss,Fire,SC,Springfield,YES,NO,Accura,Sunday,soir,52030
+460,1000,1187.96,4000000.0,0,0,20,3,1,0,4573,4,250,500,IN,Multi-vehicle Collision,Rear Collision,Minor Damage,Police,NY,Columbus,NO,,Suburu,Thursday,soir,47160
+439,500,1082.49,0.0,36100,-55000,12,3,2,3,2291,1,250,500,IN,Multi-vehicle Collision,Front Collision,Major Damage,Fire,SC,Columbus,,,Honda,Saturday,apres_midi,56430
+250,500,1055.6,0.0,69500,-40700,16,1,1,1,3691,6,100,300,IN,Single Vehicle Collision,Rear Collision,Major Damage,Other,SC,Columbus,,,Ford,Saturday,apres_midi,74800
+159,1000,894.4,0.0,0,-53700,13,1,2,0,5976,16,500,1000,IL,Single Vehicle Collision,Rear Collision,Total Loss,Police,NY,Springfield,YES,NO,Dodge,Wednesday,apres_midi,70290
+128,1000,1061.33,0.0,43300,-66200,8,1,0,3,7638,18,100,300,OH,Single Vehicle Collision,Front Collision,Major Damage,Ambulance,WV,Northbrook,NO,NO,Audi,Saturday,matin,68530
+275,2000,1190.6,0.0,0,-45300,17,1,1,3,8448,14,250,500,OH,Single Vehicle Collision,Rear Collision,Minor Damage,Fire,OH,Riverwood,,YES,Chevrolet,Tuesday,apres_midi,43230
+122,1000,1220.71,0.0,58600,-28700,5,1,2,1,3193,2,250,500,IN,Parked Car,,Minor Damage,,SC,Northbend,,YES,Chevrolet,Friday,nuit,8190
+277,2000,1177.57,0.0,0,-65500,4,1,2,3,8113,5,250,500,IL,Vehicle Theft,,Minor Damage,Police,VA,Arlington,,NO,Jeep,Saturday,nuit,3870
+138,500,1093.07,4000000.0,27700,-72400,0,1,2,2,4745,4,500,1000,OH,Single Vehicle Collision,Front Collision,Major Damage,Other,VA,Hillsdale,,NO,Volkswagen,Tuesday,nuit,83160
+231,500,920.81,0.0,0,0,14,1,2,0,8464,18,250,500,OH,Single Vehicle Collision,Rear Collision,Major Damage,Fire,SC,Hillsdale,YES,,Mercedes,Friday,apres_midi,71190
+86,500,1382.88,7000000.0,0,-30300,11,1,1,1,5936,4,100,300,OH,Single Vehicle Collision,Rear Collision,Minor Damage,Police,SC,Northbend,,YES,Chevrolet,Monday,matin,81840
+37,500,1475.93,0.0,0,-67400,17,3,1,0,3183,5,500,1000,IL,Multi-vehicle Collision,Side Collision,Minor Damage,Other,SC,Springfield,YES,NO,Dodge,Friday,apres_midi,51660
+232,500,1483.91,8000000.0,0,-33600,17,3,0,1,4995,2,250,500,OH,Multi-vehicle Collision,Rear Collision,Major Damage,Ambulance,NY,Arlington,NO,,Volkswagen,Sunday,apres_midi,70600
+272,2000,945.73,5000000.0,38600,-42800,23,1,0,0,8703,6,250,500,OH,Single Vehicle Collision,Front Collision,Minor Damage,Fire,NY,Arlington,NO,NO,Ford,Wednesday,soir,84100
+140,2000,979.26,0.0,0,-67000,2,4,0,2,5343,17,500,1000,OH,Multi-vehicle Collision,Front Collision,Major Damage,Fire,NY,Riverwood,YES,YES,Honda,Sunday,nuit,72800
+230,1000,904.7,7000000.0,68600,-22300,0,1,1,3,5559,13,100,300,IL,Single Vehicle Collision,Front Collision,Major Damage,Fire,SC,Riverwood,,NO,Accura,Tuesday,nuit,74200
+255,2000,1167.3,4000000.0,0,0,22,1,2,0,775,15,500,1000,IL,Single Vehicle Collision,Side Collision,Minor Damage,Fire,SC,Hillsdale,NO,,Volkswagen,Sunday,soir,69300
+379,500,1251.16,0.0,41400,0,14,1,0,1,4798,5,100,300,IL,Single Vehicle Collision,Front Collision,Total Loss,Ambulance,WV,Riverwood,,NO,Jeep,Sunday,apres_midi,75960
+270,500,1187.53,0.0,83200,-53300,23,3,0,0,4203,10,500,1000,OH,Multi-vehicle Collision,Side Collision,Total Loss,Other,VA,Columbus,,YES,Saab,Tuesday,soir,54340
+210,500,1467.76,0.0,38700,-33100,8,1,1,3,957,15,500,1000,OH,Single Vehicle Collision,Front Collision,Total Loss,Ambulance,NY,Northbend,,YES,Toyota,Sunday,matin,63300
+32,500,1006.77,6000000.0,0,0,15,3,2,1,1793,18,100,300,IL,Multi-vehicle Collision,Side Collision,Minor Damage,Police,SC,Northbend,YES,YES,BMW,Friday,apres_midi,70900
+93,2000,1624.82,0.0,65300,-65600,16,1,1,1,3420,9,250,500,OH,Single Vehicle Collision,Side Collision,Minor Damage,Ambulance,WV,Northbend,,,BMW,Monday,apres_midi,78120
+29,2000,1352.83,0.0,0,-71700,4,4,1,2,82,2,250,500,IL,Multi-vehicle Collision,Rear Collision,Minor Damage,Other,SC,Hillsdale,YES,YES,Nissan,Thursday,nuit,64890
+168,1000,1389.59,0.0,0,-42600,23,3,1,3,7561,0,500,1000,IL,Multi-vehicle Collision,Rear Collision,Major Damage,Fire,NY,Northbend,YES,NO,Chevrolet,Tuesday,soir,41580
+298,500,1451.01,0.0,47800,0,17,1,2,2,2282,3,250,500,OH,Single Vehicle Collision,Front Collision,Minor Damage,Ambulance,NY,Springfield,NO,NO,Jeep,Saturday,apres_midi,28100
+290,500,1161.03,5000000.0,45300,0,20,2,1,1,660,1,250,500,IL,Multi-vehicle Collision,Side Collision,Minor Damage,Fire,VA,Northbrook,,,Nissan,Friday,soir,41520
+175,1000,1123.87,8000000.0,0,0,5,1,2,0,2607,20,500,1000,IN,Vehicle Theft,,Trivial Damage,Police,NY,Arlington,,YES,Volkswagen,Thursday,nuit,7290
+193,500,1155.38,0.0,34200,-32300,6,1,0,0,3683,14,100,300,IL,Single Vehicle Collision,Side Collision,Minor Damage,Fire,NY,Columbus,NO,YES,Accura,Wednesday,matin,63900
+182,2000,1441.06,0.0,53800,-78300,18,1,2,3,2099,10,500,1000,OH,Single Vehicle Collision,Side Collision,Total Loss,Police,NY,Riverwood,,YES,Dodge,Thursday,soir,89650
+259,500,947.75,0.0,0,-39300,15,1,1,3,2039,7,100,300,IL,Vehicle Theft,,Trivial Damage,Police,SC,Riverwood,NO,NO,Audi,Tuesday,apres_midi,7680
+196,2000,1475.73,0.0,57000,-27300,8,3,2,0,8239,1,500,1000,IN,Multi-vehicle Collision,Side Collision,Major Damage,Police,VA,Columbus,,NO,Nissan,Sunday,matin,60400
+32,2000,566.11,5000000.0,0,0,22,1,0,0,7594,0,250,500,IL,Parked Car,,Trivial Damage,Police,NC,Springfield,YES,NO,Honda,Wednesday,soir,2640
+436,2000,1407.01,5000000.0,47400,-27600,10,1,0,2,4638,18,250,500,OH,Single Vehicle Collision,Rear Collision,Major Damage,Police,WV,Riverwood,,,BMW,Saturday,matin,59900
+10,1000,1185.78,0.0,0,-60700,5,1,0,2,180,4,250,500,IN,Single Vehicle Collision,Side Collision,Minor Damage,Police,NC,Northbend,,,Accura,Sunday,nuit,48950
+320,2000,1730.49,7000000.0,46300,-41700,13,3,2,0,636,20,250,500,IL,Multi-vehicle Collision,Front Collision,Minor Damage,Fire,WV,Northbrook,NO,NO,Saab,Saturday,apres_midi,56160
+96,500,1399.27,6000000.0,38900,-48700,22,1,0,0,4900,11,100,300,OH,Single Vehicle Collision,Side Collision,Total Loss,Fire,NC,Arlington,,YES,Ford,Tuesday,soir,53440
+236,1000,802.24,0.0,0,-62500,16,1,0,1,8167,1,250,500,OH,Single Vehicle Collision,Side Collision,Major Damage,Ambulance,WV,Northbrook,NO,,Mercedes,Monday,apres_midi,66840
+4,500,1381.88,5000000.0,0,-77800,4,1,0,2,4653,7,250,500,IL,Vehicle Theft,,Trivial Damage,Police,SC,Hillsdale,NO,,Jeep,Saturday,nuit,4200
+130,2000,1193.4,0.0,0,-40800,16,3,2,3,890,10,500,1000,IL,Multi-vehicle Collision,Side Collision,Total Loss,Other,SC,Columbus,NO,,Suburu,Monday,apres_midi,48950
+121,500,1285.42,0.0,0,0,11,1,1,1,8745,15,500,1000,IN,Single Vehicle Collision,Front Collision,Major Damage,Fire,VA,Northbrook,NO,NO,Dodge,Wednesday,matin,67300
+288,1000,1046.71,0.0,0,0,4,3,2,1,4527,6,100,300,IL,Multi-vehicle Collision,Rear Collision,Major Damage,Fire,NC,Hillsdale,,,Mercedes,Friday,nuit,48060
+89,1000,988.93,0.0,27600,0,11,1,2,3,6610,16,250,500,IN,Single Vehicle Collision,Front Collision,Total Loss,Other,NY,Columbus,,YES,Dodge,Friday,matin,84590
+410,2000,714.03,0.0,0,-17000,0,1,0,2,1632,14,100,300,IL,Single Vehicle Collision,Side Collision,Minor Damage,Ambulance,WV,Northbend,YES,NO,Honda,Monday,nuit,59520
+285,1000,1216.68,0.0,55100,0,8,1,1,1,8499,2,100,300,IN,Vehicle Theft,,Trivial Damage,Police,SC,Columbus,NO,NO,Ford,Tuesday,matin,2700
+330,1000,978.46,0.0,0,0,19,1,0,0,4421,20,500,1000,IL,Single Vehicle Collision,Side Collision,Total Loss,Fire,NY,Hillsdale,YES,NO,Chevrolet,Wednesday,soir,49060
+381,500,1459.99,0.0,35900,0,8,1,1,2,8675,4,500,1000,OH,Single Vehicle Collision,Rear Collision,Major Damage,Fire,SC,Northbrook,YES,YES,Accura,Monday,matin,60600
+121,1000,1061.98,6000000.0,0,0,16,1,0,1,2884,13,500,1000,IL,Single Vehicle Collision,Rear Collision,Minor Damage,Police,WV,Hillsdale,NO,YES,BMW,Sunday,apres_midi,65250
+280,1000,1397.67,0.0,57900,0,0,3,1,2,1287,16,250,500,IN,Multi-vehicle Collision,Front Collision,Minor Damage,Other,NY,Arlington,YES,NO,Ford,Thursday,nuit,84720
+209,500,1264.99,0.0,67800,0,22,1,1,1,6600,20,100,300,IN,Single Vehicle Collision,Side Collision,Minor Damage,Fire,VA,Northbrook,,NO,Chevrolet,Thursday,soir,37800
+154,500,795.23,0.0,36900,0,15,3,2,1,9096,1,100,300,IN,Multi-vehicle Collision,Rear Collision,Major Damage,Police,NY,Springfield,YES,,Nissan,Saturday,apres_midi,69480
+126,2000,1078.22,0.0,54500,0,2,3,0,1,2658,8,100,300,IN,Multi-vehicle Collision,Side Collision,Major Damage,Fire,SC,Northbend,NO,YES,Chevrolet,Monday,nuit,58410
+127,2000,1326.44,5000000.0,0,0,12,2,1,1,5558,20,250,500,OH,Multi-vehicle Collision,Front Collision,Total Loss,Fire,SC,Arlington,YES,,Saab,Tuesday,apres_midi,66950
+299,1000,1653.32,0.0,0,-48800,3,1,2,0,2270,6,500,1000,OH,Single Vehicle Collision,Rear Collision,Minor Damage,Ambulance,WV,Springfield,YES,,Suburu,Sunday,nuit,54240
+235,500,1046.58,4000000.0,0,-31700,1,1,2,1,1478,5,100,300,IL,Vehicle Theft,,Trivial Damage,,NY,Hillsdale,,NO,Chevrolet,Saturday,nuit,4950
+225,1000,1217.84,5000000.0,49600,0,19,3,2,2,5181,0,100,300,OH,Multi-vehicle Collision,Front Collision,Minor Damage,Fire,WV,Northbrook,,NO,Volkswagen,Saturday,soir,57600
+80,1000,1740.57,0.0,0,-18600,3,1,0,1,46,4,500,1000,IL,Single Vehicle Collision,Rear Collision,Major Damage,Police,SC,Northbend,,,Dodge,Tuesday,nuit,33480
+180,1000,1252.48,0.0,0,-55800,17,1,1,3,3495,15,500,1000,IL,Vehicle Theft,,Minor Damage,,OH,Springfield,,NO,Chevrolet,Tuesday,apres_midi,5100
+146,1000,1457.65,5000000.0,0,0,0,3,1,3,8901,5,100,300,OH,Multi-vehicle Collision,Rear Collision,Major Damage,Ambulance,VA,Riverwood,NO,,Toyota,Tuesday,nuit,52380
+41,1000,1383.13,0.0,46700,0,12,1,1,1,3259,18,100,300,IL,Vehicle Theft,,Trivial Damage,Police,SC,Riverwood,YES,,Jeep,Saturday,apres_midi,6890
+233,2000,1603.42,0.0,61600,-30200,17,1,0,2,8496,10,100,300,IL,Single Vehicle Collision,Front Collision,Total Loss,Fire,NY,Columbus,YES,YES,Toyota,Friday,apres_midi,80520
+434,2000,1422.95,0.0,0,0,15,3,1,3,5321,12,500,1000,OH,Multi-vehicle Collision,Rear Collision,Major Damage,Other,SC,Columbus,NO,NO,Nissan,Saturday,apres_midi,66240
+356,2000,1155.97,0.0,0,0,5,1,0,3,3471,6,250,500,IN,Single Vehicle Collision,Side Collision,Minor Damage,Other,SC,Columbus,YES,,Dodge,Monday,nuit,61490
+134,500,1612.43,0.0,36400,0,2,1,2,1,8772,0,500,1000,IL,Single Vehicle Collision,Side Collision,Total Loss,Fire,VA,Springfield,,YES,BMW,Thursday,nuit,64240
+292,1000,1358.91,0.0,0,0,4,1,0,2,8739,18,500,1000,IL,Vehicle Theft,,Trivial Damage,Police,WV,Northbend,NO,,Suburu,Friday,nuit,7370
+124,1000,1198.15,0.0,0,-43200,19,3,0,2,8295,20,250,500,IL,Multi-vehicle Collision,Front Collision,Total Loss,Other,VA,Springfield,NO,YES,BMW,Saturday,soir,73560
+156,500,1479.48,0.0,0,0,15,1,1,3,8334,7,250,500,IL,Single Vehicle Collision,Front Collision,Major Damage,Other,NY,Northbrook,YES,YES,Dodge,Tuesday,apres_midi,74690
+267,2000,1111.17,0.0,35000,0,3,1,2,3,3830,20,250,500,OH,Parked Car,,Trivial Damage,,WV,Arlington,YES,YES,Toyota,Tuesday,nuit,4950
+91,1000,1022.46,0.0,52700,0,15,3,0,2,5606,19,250,500,IL,Multi-vehicle Collision,Front Collision,Minor Damage,Other,SC,Arlington,,,Jeep,Monday,apres_midi,74200
+269,500,1463.82,0.0,0,-72300,23,1,0,0,8863,8,100,300,IN,Single Vehicle Collision,Rear Collision,Minor Damage,Police,SC,Northbend,YES,,Saab,Saturday,soir,79300
+155,1000,1088.34,0.0,81100,0,16,3,2,3,4225,7,500,1000,IL,Multi-vehicle Collision,Front Collision,Total Loss,Police,NY,Arlington,YES,NO,BMW,Tuesday,apres_midi,29790
+303,1000,671.01,7000000.0,42900,-61500,20,1,2,0,5838,2,500,1000,OH,Single Vehicle Collision,Rear Collision,Minor Damage,Fire,NC,Springfield,,,Nissan,Thursday,soir,60210
+219,500,1134.91,0.0,68700,0,6,1,1,0,3014,18,100,300,OH,Vehicle Theft,,Trivial Damage,,SC,Riverwood,,NO,Toyota,Thursday,matin,6400
+194,500,1416.24,0.0,0,0,7,1,1,0,1079,12,500,1000,IL,Parked Car,,Minor Damage,,WV,Northbend,YES,,Nissan,Thursday,matin,5940
+371,1000,1532.47,0.0,60300,-24700,7,1,0,3,3383,3,500,1000,IN,Single Vehicle Collision,Rear Collision,Major Damage,Fire,NY,Arlington,YES,YES,Dodge,Monday,matin,75400
+163,1000,1004.63,6000000.0,26900,0,14,3,2,0,4664,16,100,300,IN,Multi-vehicle Collision,Rear Collision,Total Loss,Ambulance,SC,Hillsdale,YES,NO,Suburu,Wednesday,apres_midi,63910
+91,2000,1073.83,0.0,0,0,4,1,1,2,7455,7,100,300,IL,Vehicle Theft,,Trivial Damage,,NY,Arlington,,,BMW,Saturday,nuit,7260
+235,500,1072.62,0.0,39900,-60200,7,4,2,1,8915,9,250,500,IN,Multi-vehicle Collision,Side Collision,Total Loss,Other,WV,Springfield,,YES,Toyota,Wednesday,matin,69100
+103,1000,1537.33,0.0,0,-74800,11,3,1,1,2623,7,100,300,IN,Multi-vehicle Collision,Front Collision,Minor Damage,Police,NY,Springfield,YES,NO,Jeep,Friday,matin,77700
+360,1000,1526.61,0.0,0,-32900,5,1,2,2,4813,6,500,1000,IL,Vehicle Theft,,Minor Damage,Police,SC,Hillsdale,YES,,Dodge,Friday,nuit,4620
+238,2000,1488.02,0.0,0,-39200,9,1,1,3,3003,5,250,500,IN,Vehicle Theft,,Minor Damage,Police,NY,Northbrook,YES,YES,Chevrolet,Wednesday,matin,5500
+159,2000,1462.76,0.0,69200,-36900,23,3,2,0,2776,11,100,300,IN,Multi-vehicle Collision,Rear Collision,Major Damage,Ambulance,NY,Columbus,YES,NO,Mercedes,Tuesday,soir,44880
+97,500,1588.26,0.0,56700,-49300,22,3,2,1,4657,1,500,1000,OH,Multi-vehicle Collision,Side Collision,Total Loss,Other,VA,Riverwood,YES,YES,Saab,Saturday,soir,75690
+35,2000,653.66,0.0,52100,-46900,22,3,0,0,1279,6,500,1000,IN,Multi-vehicle Collision,Rear Collision,Minor Damage,Fire,SC,Springfield,NO,,BMW,Tuesday,soir,78300
+111,500,1459.97,5000000.0,0,0,2,3,1,2,4541,4,250,500,OH,Multi-vehicle Collision,Side Collision,Major Damage,Police,SC,Northbend,NO,NO,Ford,Friday,nuit,80850
+103,500,1354.83,0.0,66300,0,14,2,2,2,272,5,100,300,IL,Multi-vehicle Collision,Front Collision,Minor Damage,Police,NY,Arlington,NO,,Volkswagen,Sunday,apres_midi,40600
+73,500,803.36,0.0,0,0,15,3,0,0,2117,2,100,300,OH,Multi-vehicle Collision,Rear Collision,Total Loss,Other,WV,Springfield,,YES,Audi,Wednesday,apres_midi,57000
+426,2000,1097.71,0.0,29600,-22300,13,1,2,3,6289,18,500,1000,IL,Single Vehicle Collision,Side Collision,Minor Damage,Police,SC,Springfield,YES,,Dodge,Monday,apres_midi,100800
+147,1000,1306.78,0.0,0,0,22,1,1,0,8139,20,250,500,IN,Single Vehicle Collision,Front Collision,Total Loss,Ambulance,SC,Northbend,,NO,Toyota,Wednesday,soir,81120
+458,1000,1685.69,0.0,31400,0,23,1,2,2,2175,20,100,300,IN,Single Vehicle Collision,Front Collision,Total Loss,Police,VA,Hillsdale,,YES,Jeep,Tuesday,soir,71800
