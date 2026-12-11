@@ -1,0 +1,16 @@
+pandas>=2.2
+numpy>=1.26
+matplotlib>=3.8
+pytest>=8.0
+nbformat>=5.9
+nbconvert>=7.16
+ipykernel>=6.29
+markdown>=3.5
+
+kagglehub 
+seaborn 
+scipy 
+jinja2 
+streamlit 
+plotly 
+pytest
