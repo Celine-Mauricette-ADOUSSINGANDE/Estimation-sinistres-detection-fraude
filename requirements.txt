@@ -14,3 +14,4 @@ jinja2
 streamlit 
 plotly 
 pytest
+joblib
