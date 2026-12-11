@@ -15,3 +15,5 @@ streamlit
 plotly 
 pytest
 joblib
+shap
+scikit-learn
